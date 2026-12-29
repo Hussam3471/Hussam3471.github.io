@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="55%" stop-color="#0F1D38"/>
+      <stop offset="100%" stop-color="#132A4A"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg1)"/>
+  <g opacity="0.14" stroke="#94A3B8" stroke-width="1">
+    <path d="M0 90h960M0 180h960M0 270h960M0 360h960M0 450h960"/>
+    <path d="M160 0v540M320 0v540M480 0v540M640 0v540M800 0v540"/>
+  </g>
+  <rect x="652" y="38" width="264" height="30" rx="15" fill="#38BDF8" fill-opacity="0.15" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <text x="672" y="58" fill="#7DD3FC" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" letter-spacing="1">AGENT-ORCHESTRATED PIPELINE</text>
+  <text x="44" y="114" fill="#F8FAFC" font-family="Segoe UI, Inter, sans-serif" font-size="30" font-weight="700">AI Video Production Pipeline</text>
+  <text x="44" y="144" fill="#94A3B8" font-family="Segoe UI, Inter, sans-serif" font-size="16">Script → Prompt Validation → Chrome CDP Generation → Automated QA → 1080p EBU R128 Master</text>
+
+  <!-- Stage cards -->
+  <g transform="translate(44,196)">
+    <rect width="160" height="148" rx="14" fill="#13223D" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="18" y="34" fill="#38BDF8" font-family="Consolas, monospace" font-size="12" font-weight="700">01 · VALIDATE</text>
+    <text x="18" y="64" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700">26 Prompts</text>
+    <text x="18" y="92" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="12.5">Word-ceiling &amp;</text>
+    <text x="18" y="110" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="12.5">phonetic QA gate</text>
+    <rect x="18" y="124" width="76" height="6" rx="3" fill="#38BDF8" fill-opacity="0.6"/>
+  </g>
+  <path d="M210 270h26" stroke="url(#accent1)" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="238,264 248,270 238,276" fill="#818CF8"/>
+
+  <g transform="translate(254,196)">
+    <rect width="182" height="148" rx="14" fill="#13223D" stroke="#818CF8" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="18" y="34" fill="#A5B4FC" font-family="Consolas, monospace" font-size="12" font-weight="700">02 · GENERATE</text>
+    <text x="18" y="64" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700">Chrome CDP</text>
+    <text x="18" y="92" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="12.5">Isolated profiles,</text>
+    <text x="18" y="110" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="12.5">stills + 1080p video</text>
+    <rect x="18" y="124" width="110" height="6" rx="3" fill="#818CF8" fill-opacity="0.7"/>
+  </g>
+  <path d="M442 270h26" stroke="url(#accent1)" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="470,264 480,270 470,276" fill="#38BDF8"/>
+
+  <g transform="translate(486,196)">
+    <rect width="176" height="148" rx="14" fill="#13223D" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="18" y="34" fill="#6EE7B7" font-family="Consolas, monospace" font-size="12" font-weight="700">03 · AUDIO/VIDEO QA</text>
+    <text x="18" y="64" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700">Auto Defect Gate</text>
+    <text x="18" y="92" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="12.5">silencedetect,</text>
+    <text x="18" y="110" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="12.5">blackdetect, sheets</text>
+    <rect x="18" y="124" width="124" height="6" rx="3" fill="#34D399" fill-opacity="0.7"/>
+  </g>
+  <path d="M668 270h26" stroke="#34D399" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="696,264 706,270 696,276" fill="#34D399"/>
+
+  <g transform="translate(712,196)">
+    <rect width="204" height="148" rx="14" fill="#162A44" stroke="#38BDF8" stroke-width="1.8"/>
+    <text x="18" y="34" fill="#38BDF8" font-family="Consolas, monospace" font-size="12" font-weight="700">04 · MASTER</text>
+    <text x="18" y="64" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700">FFmpeg 1080p</text>
+    <text x="18" y="92" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="12.5">EBU R128 (-16 LUFS)</text>
+    <text x="18" y="110" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="12.5">CAS upscale + ducking</text>
+    <rect x="18" y="124" width="164" height="6" rx="3" fill="url(#accent1)"/>
+  </g>
+
+  <!-- Bottom stats bar -->
+  <rect x="44" y="394" width="872" height="96" rx="14" fill="#0D192E" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="80" y="434" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">1920 × 1080</text>
+  <text x="80" y="460" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="13">Full HD Master Output</text>
+  <line x1="274" y1="414" x2="274" y2="470" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="310" y="434" fill="#38BDF8" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">-16 LUFS</text>
+  <text x="310" y="460" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="13">EBU R128 Broadcast Audio</text>
+  <line x1="528" y1="414" x2="528" y2="470" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="564" y="434" fill="#A5B4FC" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">Multi-Laptop</text>
+  <text x="564" y="460" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="13">Parallel Isolated Execution</text>
+  <line x1="756" y1="414" x2="756" y2="470" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="786" y="434" fill="#6EE7B7" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">Zero Deps</text>
+  <text x="786" y="460" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="13">Python Stdlib</text>
+</svg>
