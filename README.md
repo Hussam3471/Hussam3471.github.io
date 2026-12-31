@@ -8,6 +8,7 @@ Personal developer portfolio showcasing 12 full-stack, generative-AI automation,
 ## Features
 
 - **Interactive Project Showcase** — Filter 12 projects across Full Stack Apps, AI & Automation, Desktop Utilities, and Websites, with a multi-screenshot gallery modal.
+- **Bilingual English & Arabic (RTL)** — Instant `العربية / EN` language switch persisted in `localStorage`, plus direct `?lang=ar` / `?lang=en` deep-link support.
 - **Dark & Light Themes** — High-contrast obsidian dark mode and clean light mode persisted in `localStorage`.
 - **Zero Build Step** — Pure static HTML/CSS/JS; deploys directly from `main` to `https://Hussam3471.github.io/`.
 - **Static Contact Form** — Formspree-ready endpoint with automatic `mailto:` fallback.
