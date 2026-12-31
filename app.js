@@ -15,7 +15,7 @@ const I18N = {
     heroBadge: "Available for Full Stack & AI Automation roles",
     heroTitle: 'Turning operational bottlenecks into <span class="gradient-text">working software</span>.',
     heroLead: "I'm <strong>Hussam Orabi</strong>, an Information Technology Engineer specializing in full-stack web applications, native desktop utilities, generative-AI automation pipelines, and the infrastructure they run on.",
-    heroCtaProjects: "Explore 12 Projects",
+    heroCtaProjects: "Explore 11 Projects",
     heroCtaContact: "Get in Touch",
     statRepos: "Open-source & production repos",
     statWorkflows: "Multimodal n8n AI workflows",
@@ -111,7 +111,7 @@ const I18N = {
     heroBadge: "متاح لفرص تطوير Full Stack والأتمتة بالذكاء الاصطناعي",
     heroTitle: 'أحوّل مشكلات العمل اليومية إلى <span class="gradient-text">برمجيات فعّالة</span>.',
     heroLead: "أنا <strong>حسام عرابي</strong>، مهندس تكنولوجيا معلومات متخصص في تطوير تطبيقات الويب المتكاملة، وتطبيقات سطح المكتب، ومنظومات الأتمتة بالذكاء الاصطناعي التوليدي، وإدارة البنية التحتية التي تعمل عليها.",
-    heroCtaProjects: "استكشف 12 مشروعاً",
+    heroCtaProjects: "استكشف 11 مشروعاً",
     heroCtaContact: "تواصل معي",
     statRepos: "مشروعاً مفتوح المصدر ومنتجاً",
     statWorkflows: "منظومات n8n متعددة الوسائط",
@@ -407,36 +407,6 @@ const PROJECTS = [
       { src: "assets/screenshots/radai-chest-xray-classifier/dashboard.png", alt: "RadAI analytics dashboard" },
       { src: "assets/screenshots/radai-chest-xray-classifier/analyze.png", alt: "Chest X-ray upload and analysis view" },
       { src: "assets/screenshots/radai-chest-xray-classifier/patients.png", alt: "Patient records table" }
-    ]
-  },
-  {
-    id: "pptx-to-word-extractor",
-    category: "desktop",
-    repo: "pptx-to-word-extractor",
-    tags: ["C#", ".NET 9", "WPF", "OpenXML", "GitHub Actions"],
-    en: {
-      title: "PowerPoint-to-Word Coded Extractor",
-      categoryLabel: "Desktop Utility",
-      summary: "Native Windows C# / WPF (.NET 9) tool that parses PowerPoint decks via OpenXML, matches adjacent code/text boxes, and exports individual RTL Word files.",
-      highlights: [
-        "Geometry-based horizontal pairing across multi-block slides and grouped shapes",
-        "Editable preview table, drag-and-drop even on open files, and duplicate-code merging",
-        "Preserves rich formatting and ships with headless --self-test CI and single-file win-x64 release"
-      ]
-    },
-    ar: {
-      title: "أداة استخراج PowerPoint إلى Word",
-      categoryLabel: "أداة سطح مكتب",
-      summary: "تطبيق Windows أصلي بـ C# / WPF (.NET 9) يقرأ شرائح PowerPoint عبر OpenXML ويطابق كل ترميز بالنص المجاور له ويصدّر ملفات Word عربية مستقلة.",
-      highlights: [
-        "مطابقة هندسية أفقية دقيقة تدعم عدة مربعات في الشريحة الواحدة والعناصر المجمّعة",
-        "جدول معاينة وتعديل مباشر، سحب وإفلات حتى للملفات المفتوحة، ودمج ذكي للتكرارات",
-        "يحافظ على التنسيق ويشمل اختباراً آلياً (--self-test) وبناء ملف EXE مستقل عبر GitHub Actions"
-      ]
-    },
-    images: [
-      { src: "assets/screenshots/pptx-to-word-extractor/sample-slide-1.png", alt: "Sample input slide with RTL coded text blocks" },
-      { src: "assets/screenshots/pptx-to-word-extractor/sample-slide-2.png", alt: "Sample input slide with multi-column blocks" }
     ]
   },
   {

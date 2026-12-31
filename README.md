@@ -3,11 +3,11 @@
 [![Live Site](https://img.shields.io/badge/Live-GitHub%20Pages-38BDF8?style=flat-square)](https://Hussam3471.github.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
-Personal developer portfolio showcasing 12 full-stack, generative-AI automation, desktop, and web projects — built with semantic HTML5, modern CSS3, and zero-dependency vanilla JavaScript for instant GitHub Pages deployment.
+Personal developer portfolio showcasing 11 full-stack, generative-AI automation, desktop, and web projects — built with semantic HTML5, modern CSS3, and zero-dependency vanilla JavaScript for instant GitHub Pages deployment.
 
 ## Features
 
-- **Interactive Project Showcase** — Filter 12 projects across Full Stack Apps, AI & Automation, Desktop Utilities, and Websites, with a multi-screenshot gallery modal.
+- **Interactive Project Showcase** — Filter 11 projects across Full Stack Apps, AI & Automation, Desktop Utilities, and Websites, with a multi-screenshot gallery modal.
 - **Bilingual English & Arabic (RTL)** — Instant `العربية / EN` language switch persisted in `localStorage`, plus direct `?lang=ar` / `?lang=en` deep-link support.
 - **Dark & Light Themes** — High-contrast obsidian dark mode and clean light mode persisted in `localStorage`.
 - **Zero Build Step** — Pure static HTML/CSS/JS; deploys directly from `main` to `https://Hussam3471.github.io/`.
